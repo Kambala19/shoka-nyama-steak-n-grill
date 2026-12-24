@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoka Nyama</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Shoka Nyama</h1>
+        </div>
+        <div class="nav-bar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="hero">
+        <h2>Welcome to Shoka Nyama Steak n' Grill</h2>
+        <p>Experience the best grilled meats and steaks in town. Our chefs use the finest ingredients to bring you a memorable dining experience.</p>
+        <img src="img/IMG_3115.jpeg" alt="Chef grilling">
+
+        <button class="home">Menu</button>
+        <button class="home">Prices</button>
+    </section>
+
+    <section class="home">
+        <div class="motto">
+            <h2>WHERE FLAVOR MEETS FIRE</h2>
+            <p>Welcome to our grill house, where every meal is cooked with passion and served  with love. From tender, smoky meat fresh off the grill to warm nshima and rich Zambian relishes that taste like home, we bring you the best of both worlds. Every bite is full of flavour, every plate tells a story, and every guest leaves like family. Come hungry, leave happy.</p>
+        </div>
+        
+        <aside>
+            <img src="img/IMG_3122.jpeg" alt="sliced boneless steak">
+        </aside>
+    </section>
+
+    <main>
+        <!----Menu Grids + Tabs-->
+        <div class="menu-tab">
+            <button class="tab active" onclick="showMenu('food')">Food</button>
+            <button class="tab active" onclick="showMenu('drinks')">Drink</button>
+            <button class="tab active" onclick="showMenu('liquor')">Liquor</button>
+        </div>
+
+        <!--Cards Food-->
+        <div id="food" class="panel">
+            <div class="card">
+                <h3>Grilled CHicken Quarter</h3>
+                <p>Smoky, juicy, served with chips and salad.</p>
+                <span class="price">K130</span>
+            </div>
+
+            <div class="card">
+                <h3>Grilled Chicken Half</h3>
+                <p>Perfect for one person</p>
+                <span class="price">K210</span>
+            </div>
+
+            <div class="card">
+                <h3>Full Grilled Chicken</h3>
+                <p>Whole chicken, for sharing</p>
+                <span class="price">K380</span>
+            </div>
+
+            <div class="card">
+                <h3>Nyama Choma Beef</h3>
+                <p>Tender beef, fire grilled with spices</p>
+                <span class="price">K200</span>
+            </div>
+
+            <div class="card">
+                <h3>Pork Chops</h3>
+                <p>Smoky and tender, served with chips</p>
+                <span class="price">K180</span>
+            </div>
+
+            <div class="card">
+                <h3>Beef Steak</h3>
+                <p>Thick cut, grilled to your liking.</p>
+                <span class="price">K230</span>
+            </div>
+
+            <div class="card">
+                <h3>Mixed Grill Platter</h3>
+                <p>Chicken, beef, pork and wors for 2 to 3 people.</p>
+                <span class="price">K450</span>
+            </div>
+
+            <div class="card">
+                <h3>Grill Platter Platter For 4</h3>
+                <p>Full house platter with sides and drinks.</p>
+                <span class="price">K650</span>
+            </div>
+        </div>
+        <!--Drinks card-->
+        <div id="drinks" class="panel">
+            <div class="card">
+                <h3>Coca Cola 500ml</h3>
+                <p>Chilled soft drink.</p>
+                <span class="price">K25</span>
+            </div>
+
+            <div class="card">
+                <h3>Minute Maid</h3>
+                <p>Orange, mango or cocktail</p>
+                <span class="price">K35</span>
+            </div>
+
+            <div class="card">
+                <h3>Fresh Juice</h3>
+                <p>Seasonal Fresh Juice</p>
+                <span class="price">K50</span>
+            </div>
+
+            <div class="card">
+                <h3>Milkshake</h3>
+                <p>Chocolate, vanilla or strawberry</p>
+                <span class="price">K65</span>
+            </div>
+
+            <div class="card">
+                <h3>Bottled Water</h3>
+                <p>Still Water</p>
+                <span class="price">K20</span>
+            </div>
+
+            <div class="card">
+                <h3>Soda Water / Tonic</h3>
+                <p>Mixer For your liquor</p>
+                <span class="price">K30</span>
+            </div>
+        </div>
+
+        <!--Liquor Card-->
+        <div id="liquor" class="panel">
+            <div class="card">
+                <h3>Mosi Premium Lager</h3>
+                <p>330ml bottle, ice cold</p>
+                <span class="price">K45</span>
+            </div>
+
+            <div class="card">
+                <h3>Castle Lite</h3>
+                <p>330ml bottle, ice cold</p>
+                <span class="price">K45</span>
+            </div>
+
+            <div class="card">
+                <h3>Black Label</h3>
+                <p>330ml bottle</p>
+                <span class="price">K40</span>
+            </div>
+
+            <div class="card">
+                <h3>Savanna Dry</h3>
+                <p>Cider, very cold</p>
+                <span class="price">K55</span>
+            </div>
+
+            <div class="card">
+                <h3>Hunters Dry</h3>
+                <p>Cider, very cold</p>
+                <span class="price">K55</span>
+            </div>
+
+            <div class="card">
+                <h3>Smirmoff Vodka</h3>
+                <p>Per tot</p>
+                <span class="price">K60</span>
+            </div>
+
+            <div class="card">
+                <h3>Jameson Irish Whiskey</h3>
+                <p>Per tot</p>
+                <span class="price">K80</span>
+            </div>
+
+            <div class="card">
+                <h3>Gordon's Gin</h3>
+                <p>Per tot</p>
+                <span class="price">K60</span>
+            </div>
+
+            <div class="card">
+                <h3>Hennessy VS</h3>
+                <p>Per tot</p>
+                <span class="price">K120</span>
+            </div>
+
+            <div class="card">
+                <h3>Local Cocktail</h3>
+                <p>House special mix</p>
+                <span class="price">K120</span>
+            </div>
+
+            <div class="card">
+                <h3>Mojito</h3>
+                <p>Rum, mint and lime</p>
+                <span class="price">K130</span>
+            </div>
+        </div>
+
+        <!--Our Team Section-->
+
+        <section class="team-review">
+            <div class="team-section">
+                <h3>Our Team</h3>
+            </div>
+
+            <img src="img/arseny-togulev-lNip798LiIs-unsplash.jpg">
+
+            <img src="img/fotos-TatpkrN4bHo-unsplash.jpg" alt="Chef Foto">
+
+            <img src="img/jeff-siepman-z-IxdGQ7lPU-unsplash.jpg" alt="Jeff-Siepman">
+
+            <img src="img/matheen-faiz-v0rcIyGZn6M-unsplash.jpg" alt="Matheen-faiz">
+
+
+
+        </section>
+
+        <!--Feedback Section-->
+
+        <section class="customer-feedback">
+            <div class="feedback">
+                <h3>WHAT PEOPLE SAY ABOUT US</h3>
+
+                <img src="img/jonathan-borba-4mUk_DFImbI-unsplash.jpg" alt="Jonathan-borba">
+            </div>
+            <p>Best nyama choma I have had in Lusaka in a long time. The meat was tender, smoky and full of flavour. You can taste that it was done on a real fire. I will definitely be back.</p>
+        </section>
+    </main>
+
+    <!--Footer Section-->
+
+    <div class="footer-column">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Our Menu</a></li>
+            </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-column">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Reservations</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <div class="contact">
+                <p>📍 Our Location</p>
+                <p>✉ info@shokanyama.com</p>
+                <p>☎ +260 000 000 000</p>
+                <p>Follow us on social media</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom section -->
+    <div class="footer-bottom">
+        <p>© 2026 Shoka Nyama. All rights reserved.</p>
+
+        <a href="#">Privacy Policy | Terms & Conditions</a>
+
+</body>
+</html>
