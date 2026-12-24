@@ -3,53 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
     <title>Shoka Nyama</title>
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="logo">
             <h1>Shoka Nyama</h1>
         </div>
-        <div class="nav-bar">
+        <nav class="nav-bar" aria-label="Main navigation">
             <ul>
-                <li><a href="#home">Home</a></li>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-        </div>
+        </nav>
     </header>
 
     <section id="hero">
-        <h2>Welcome to Shoka Nyama Steak n' Grill</h2>
-        <p>Experience the best grilled meats and steaks in town. Our chefs use the finest ingredients to bring you a memorable dining experience.</p>
-        <img src="img/IMG_3115.jpeg" alt="Chef grilling">
-
-        <button class="home">Menu</button>
-        <button class="home">Prices</button>
-    </section>
-
-    <section class="home">
-        <div class="motto">
-            <h2>WHERE FLAVOR MEETS FIRE</h2>
-            <p>Welcome to our grill house, where every meal is cooked with passion and served  with love. From tender, smoky meat fresh off the grill to warm nshima and rich Zambian relishes that taste like home, we bring you the best of both worlds. Every bite is full of flavour, every plate tells a story, and every guest leaves like family. Come hungry, leave happy.</p>
+        <div class="hero-content">
+            <h2>Welcome to Shoka Nyama Steak n' Grill</h2>
+            <p>Experience the best grilled meats and steaks in town. Our chefs use the finest ingredients to bring you a memorable dining experience.</p>
+            <div class="hero-actions">
+                <button class="home">Menu</button>
+                <button class="home">Prices</button>
+            </div>
         </div>
-        
-        <aside>
-            <img src="img/IMG_3122.jpeg" alt="sliced boneless steak">
-        </aside>
+        <img class="hero-image" src="img/IMG_3115.jpeg" alt="Chef grilling">
     </section>
 
     <main>
-        <!----Menu Grids + Tabs-->
-        <div class="menu-tab">
-            <button class="tab active" onclick="showMenu('food')">Food</button>
-            <button class="tab active" onclick="showMenu('drinks')">Drink</button>
-            <button class="tab active" onclick="showMenu('liquor')">Liquor</button>
-        </div>
+        <section class="menu-section" id="menu">
+            <div class="menu-heading">
+                <h2>Explore Our Menu</h2>
+            </div>
+            <div class="menu-tab" role="group" aria-label="Menu categories">
+                <button class="tab active" id="food-tab" type="button" aria-controls="food" aria-pressed="true" onclick="showMenu('food')">Food</button>
+                <button class="tab" id="drinks-tab" type="button" aria-controls="drinks" aria-pressed="false" onclick="showMenu('drinks')">Drink</button>
+                <button class="tab" id="liquor-tab" type="button" aria-controls="liquor" aria-pressed="false" onclick="showMenu('liquor')">Liquor</button>
+            </div>
 
         <!--Cards Food-->
-        <div id="food" class="panel">
+        <div id="food" class="panel" aria-labelledby="food-tab">
             <div class="card">
                 <h3>Grilled CHicken Quarter</h3>
                 <p>Smoky, juicy, served with chips and salad.</p>
@@ -99,7 +95,7 @@
             </div>
         </div>
         <!--Drinks card-->
-        <div id="drinks" class="panel">
+        <div id="drinks" class="panel" aria-labelledby="drinks-tab" hidden>
             <div class="card">
                 <h3>Coca Cola 500ml</h3>
                 <p>Chilled soft drink.</p>
@@ -138,7 +134,7 @@
         </div>
 
         <!--Liquor Card-->
-        <div id="liquor" class="panel">
+        <div id="liquor" class="panel" aria-labelledby="liquor-tab" hidden>
             <div class="card">
                 <h3>Mosi Premium Lager</h3>
                 <p>330ml bottle, ice cold</p>
@@ -205,6 +201,18 @@
                 <span class="price">K130</span>
             </div>
         </div>
+        </section>
+
+        <section class="home" id="about">
+            <div class="motto">
+                <h2>WHERE FLAVOR MEETS FIRE</h2>
+                <p>Welcome to our grill house, where every meal is cooked with passion and served  with love. From tender, smoky meat fresh off the grill to warm nshima and rich Zambian relishes that taste like home, we bring you the best of both worlds. Every bite is full of flavour, every plate tells a story, and every guest leaves like family. Come hungry, leave happy.</p>
+            </div>
+
+            <aside>
+                <img src="img/IMG_3122.jpeg" alt="sliced boneless steak">
+            </aside>
+        </section>
 
         <!--Our Team Section-->
 
@@ -237,47 +245,70 @@
         </section>
     </main>
 
-    <!--Footer Section-->
-
-    <div class="footer-column">
-            <h3>Company</h3>
-            <ul>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#">Our Story</a></li>
-                <li><a href="#">Our Menu</a></li>
-            </ul>
+    <section class="footer-cta" aria-labelledby="footer-cta-title">
+        <div class="footer-cta-copy">
+            <h2 id="footer-cta-title">Enjoy the taste of the grill</h2>
+            <p>Find your next favorite on our menu.</p>
         </div>
+        <a class="footer-cta-link" href="#menu">Explore the Menu</a>
+    </section>
 
-        <!-- Support -->
-        <div class="footer-column">
-            <h3>Support</h3>
-            <ul>
-                <li><a href="#">Contact Us</a></li>
-                <li><a href="#">FAQs</a></li>
-                <li><a href="#">Reservations</a></li>
-                <li><a href="#">Privacy Policy</a></li>
-                <li><a href="#">Terms & Conditions</a></li>
-            </ul>
-        </div>
+    <footer class="site-footer" id="contact">
+        <div class="footer-columns">
+            <div class="footer-column">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                </ul>
+            </div>
 
-        <!-- Contact -->
-        <div class="footer-column">
-            <h3>Contact Us</h3>
-            <div class="contact">
-                <p>📍 Our Location</p>
-                <p>✉ info@shokanyama.com</p>
-                <p>☎ +260 000 000 000</p>
-                <p>Follow us on social media</p>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#contact">Reservations</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms &amp; Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <div class="contact">
+                    <p>📍 Our Location</p>
+                    <p>✉ info@shokanyama.com</p>
+                    <p>☎ +260 000 000 000</p>
+                    <p>Follow us on social media</p>
+                </div>
             </div>
         </div>
 
-    </div>
+        <div class="footer-bottom">
+            <p>© 2026 Shoka Nyama. All rights reserved.</p>
+            <a href="#">Privacy Policy | Terms &amp; Conditions</a>
+        </div>
+    </footer>
 
-    <!-- Bottom section -->
-    <div class="footer-bottom">
-        <p>© 2026 Shoka Nyama. All rights reserved.</p>
+    <script>
+        function showMenu(menuId) {
+            const activePanel = document.getElementById(menuId);
+            if (!activePanel || !activePanel.classList.contains("panel")) {
+                return;
+            }
 
-        <a href="#">Privacy Policy | Terms & Conditions</a>
+            document.querySelectorAll(".menu-section .panel").forEach((panel) => {
+                panel.hidden = panel !== activePanel;
+            });
 
+            document.querySelectorAll(".menu-tab .tab").forEach((tab) => {
+                const isActive = tab.getAttribute("aria-controls") === menuId;
+                tab.classList.toggle("active", isActive);
+                tab.setAttribute("aria-pressed", String(isActive));
+            });
+        }
+    </script>
 </body>
 </html>

@@ -1,5 +1,18 @@
-{
-    "cSpell.words": [
-        "Choma"
-    ]
+﻿{
+    "cSpell.words":  [
+                         "Choma"
+                     ],
+    "editor.inlineSuggest.enabled":  true,
+    "editor.quickSuggestions":  true,
+    "editor.suggestOnTriggerCharacters":  true,
+    "editor.acceptSuggestionOnEnter":  "on",
+    "editor.tabCompletion":  "on",
+    "editor.parameterHints.enabled":  true,
+    "editor.wordBasedSuggestions":  "matchingDocuments",
+    "editor.suggest.showWords":  true,
+    "editor.snippetSuggestions":  "inline",
+    "github.copilot.enable":  {
+                                  "*":  true
+                              },
+    "github.copilot.nextEditSuggestions.enabled":  true
 }
